@@ -63,8 +63,8 @@ Currently, the meeting room booking is managed by reception staff. As a result, 
 
 | Risk | Mitigation |
 |------|------------|
-| [Risk 1] | [Mitigation 1] |
-| [Risk 2] | [Mitigation 2] |
+| Limited experience with AI implementation and user authorisation and authentication | Allocated additional time for learning, prototyping and debugging |
+| AI insights may not be useful or relevant to the organisation’s actual room usage patterns | Validate AI outputs using real utilisation data, refine prompts iteratively, and provide a fallback to the standard utilisation report |
 
 ## 9. Timeline
 [Insert your timeline or link to your 12‑week plan.]
