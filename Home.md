@@ -20,43 +20,51 @@ Currently, the meeting room booking is managed by reception staff. As a result, 
 ## 4. Scope
 
 ### In‑Scope
+- room addition, modification and deletion
 - room searching by equipment, date and time and capacity 
 - room booking and cancellation
+- room booking records display
 - user authorisation and authentication
+- user addition and deactivation
 - user access right: normal users, privileged users and administrators 
 - meeting room utilisation report
+- AI natural language room searching
+- AI room utilisation insight
 
 ### Out‑of‑Scope
-- [Feature 1]
-- [Feature 2]
+- room change
 
 ## 5. Stakeholders
-- Product Owner: [Name or “N/A”]
-- Developer: [Your name]
-- Admin Users: [Description]
-- End Users: [Description]
+- Product Owner: Admin department - defines requirements and priorities.
+- Developer: Winnie Kwok - builds the system.
+- Application Administrator: Admin department - manage rooms, equipment, user permissions and cancel rooms booked by others.
+- Privileged User: Secretaries - book and cancel all rooms.
+- Normal User: All staff - book and cancel non-specialised rooms.
 
 ## 6. High‑Level Requirements
-- [Requirement 1]
-- [Requirement 2]
-- [Requirement 3]
+- Administrators can add, modify and delete rooms(capacity and equipment).
+- Administrators can add, modify and deactivate users(role).
+- Administrators can book all available rooms and cancel all rooms.
+- Administrators can retrieve meeting room utilisation report.
+- Administrators can see room booking records.
+- Administrators can use AI room utilisation insight to understand room utilisation patterns and get insights.
+- Privileged Users can book all available rooms and cancel rooms booked by themselves.
+- Normal Users can book and cancel non-specialised rooms booked by themselves.
+- Privileged Users and Normal Users can see their booking records.
+- Users can use AI natural language room searching function to search for available rooms. 
 
-## 7. AI Features (If applicable)
-- [AI Feature 1]
-- [AI Feature 2]
-- [AI Feature 3]
+## 7. Success Criteria
+- Users can search and book rooms easily.
+- Administrator can manage rooms, users and booking effectively.
+- Users can use AI features to help room booking.
+- Administrator can use AI features to understand and optimise room utilisation. 
 
-## 8. Success Criteria
-- [Success metric 1]
-- [Success metric 2]
-- [Success metric 3]
-
-## 9. Risks and Mitigations
+## 8. Risks and Mitigations
 
 | Risk | Mitigation |
 |------|------------|
 | [Risk 1] | [Mitigation 1] |
 | [Risk 2] | [Mitigation 2] |
 
-## 10. Timeline
+## 9. Timeline
 [Insert your timeline or link to your 12‑week plan.]
