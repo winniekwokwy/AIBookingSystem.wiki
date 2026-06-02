@@ -1,4 +1,5 @@
 --- Tuesday 2 June ---
+
 Yesterday: 	Watch Microsoft Learn C# for beginners videos(Part 4- 10)
 Today:     	Create GitHub repository for the AI room booking system
                 Learn and Formulate project charter
