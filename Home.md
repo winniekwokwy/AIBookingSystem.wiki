@@ -67,19 +67,10 @@ Currently, the meeting room booking is managed by reception staff. As a result, 
 | AI insights may not be useful or relevant to the organisation’s actual room usage patterns | Validate AI outputs using real utilisation data, refine prompts iteratively, and provide a fallback to the standard utilisation report |
 
 ## 9. Timeline
-<head></head>
-Phase | Description | Duration
--- | -- | --
-Define scope, objectives, stakeholders, risks, and high‑level requirements | 1 week
-Build room search, booking, cancellation, authentication, authorisation, utilisation report | 3–4 weeks
-Implement AI natural‑language search and AI utilisation insights | 2–3 weeks
-Test backend logic, AI accuracy, refine prompts, fix bugs | 1–2 weeks
-Write documentation, prepare demo, final polish | 1 week
-
 | **Phase** | **Description** | **Duration** |
 | --- | --- | --- |
-| **[[Requirements & Planning]]** | Define scope, objectives, stakeholders, risks, and high‑level requirements | 1 week |
-| **[[Backend Core Development]]** | Build room search, booking, cancellation, authentication, authorisation, utilisation report | 3–4 weeks |
-| **[[AI Feature Development]]** | Implement AI natural‑language search and AI utilisation insights | 2–3 weeks |
-| **[[Testing & Refinement]]** | Test backend logic, AI accuracy, refine prompts, fix bugs | 1–2 weeks |
-| **[[Documentation & Finalisation]]** | Write documentation, prepare demo, final polish | 1 week |
+| **Requirements & Planning** | Define scope, objectives, stakeholders, risks, and high‑level requirements | 1 week |
+| **Backend Core Development** | Build room search, booking, cancellation, authentication, authorisation, utilisation report | 3–4 weeks |
+| **AI Feature Development** | Implement AI natural‑language search and AI utilisation insights | 2–3 weeks |
+| **Testing & Refinement** | Test backend logic, AI accuracy, refine prompts, fix bugs | 1–2 weeks |
+| **Documentation & Finalisation** | Write documentation, prepare demo, final polish | 1 week |
