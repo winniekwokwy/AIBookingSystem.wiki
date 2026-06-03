@@ -1,7 +1,5 @@
 Welcome to the AI-powered Room Booking System wiki!
 
-# Project Charter — AI-powered Room Booking System
-
 ## 1. Project Overview
 This project aims to build an AI‑powered meeting room booking system that:
 
