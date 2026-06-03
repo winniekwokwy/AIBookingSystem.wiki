@@ -45,6 +45,7 @@ Currently, the meeting room booking is managed by reception staff. As a result, 
 - Administrators can book all available rooms and cancel all rooms.
 - Administrators can see room booking records.
 - Users can book and cancel rooms booked by themselves.
+- Users can see their own room booking records.
 - All Users can use AI features.
 
 ## 7. Success Criteria
