@@ -1,5 +1,3 @@
-Welcome to the AI-powered Room Booking System wiki!
-
 ## 1. Project Overview
 This project aims to build an AI‑powered meeting room booking system that:
 
