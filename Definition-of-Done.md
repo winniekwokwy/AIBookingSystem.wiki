@@ -1,1 +1,1 @@
-To complete
+checklist every story must pass
