@@ -1,1 +1,1 @@
-To complete
+system diagram, tech stack, API spec, data model, design decisions
