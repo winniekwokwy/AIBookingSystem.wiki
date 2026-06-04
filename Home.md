@@ -1,1 +1,1 @@
-Welcome to the AIBookingSystem wiki!
+Welcome to the AI Room Booking System wiki!
