@@ -12,12 +12,12 @@ AI Room Booking System
 ## 4. Scope
 
 ### In‑Scope
-- room addition 
+- room creation 
 - room searching by date and time 
 - room booking and cancellation
 - room booking records display
 - user authorisation and authentication
-- user addition 
+- user creation 
 - user access right: normal users and administrators
 - AI summarisation
 - natural language booking
@@ -39,7 +39,7 @@ AI Room Booking System
 ## 6. Success criteria
 - The system is able to authenticate users and authorise users with appropriate access rights.
 - No double booking is allowed.
-- Administrators are able to add rooms and users.
+- Administrators are able to create rooms and users.
 - Users are able to book and cancel meeting rooms.
 - Users are able to see their bookings.
 - Users are able to know the status of meeting room bookings (AI summarisation).
