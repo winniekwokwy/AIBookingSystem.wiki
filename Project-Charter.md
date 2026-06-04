@@ -42,7 +42,7 @@ AI Room Booking System
 - Administrators are able to create rooms and users.
 - Users are able to book and cancel meeting rooms.
 - Users are able to see their bookings.
-- Users are able to know the status of meeting room bookings (AI summarisation).
+- Administrators are able to have insight of meeting room bookings (AI summarisation).
 - Users are able to instruct AI to book a room for them (Natural language booking + semantic search).
 - Users are able to talk to AI and manage bookings (Conversational agent).
 
