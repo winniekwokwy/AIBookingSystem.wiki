@@ -1,1 +1,4 @@
-user stories with acceptance criteria
+ User Stories | Acceptance Criteria |
+|------|--------------|
+|  |         |
+|  |         |
