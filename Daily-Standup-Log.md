@@ -14,3 +14,10 @@ Today:     	Simplified the scope of the project.
 
 Blockers:  	Fine tuning the project roadmap.
 
+--- Tuesday 4 June ---
+
+Yesterday: 	Simplified the scope of the project.
+
+Today:     	Updated the project charter based on the PM guide; read the Scrum Guide and understood more about this.
+
+Blockers:  	-
