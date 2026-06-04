@@ -33,8 +33,8 @@ AI Room Booking System
 
 ## 5. Constraints
 - Summer is around the corner that I may be distracted by many things, such as World Cup, Wimbledon tournament or simply a sunny day
-- Limited experiences on designing a system with latest programming languages
-- Limited 
+- Limited experience on designing a system with latest programming languages
+- Limited experience with AI implementation and user authorisation and authentication 
 
 ## 6. Success criteria
 - The system is able to authenticate users and authorise users with appropriate access rights.
