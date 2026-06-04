@@ -18,6 +18,6 @@ Blockers:  	Fine tuning the project roadmap.
 
 Yesterday: 	Simplified the scope of the project.
 
-Today:     	Updated the project charter based on the PM guide; read the Scrum Guide and understood more about this.
+Today:     	Updated the project charter based on the PM guide; read the Scrum Guide and understood more about this; Created user stories and the corresponding criteria.
 
 Blockers:  	-
