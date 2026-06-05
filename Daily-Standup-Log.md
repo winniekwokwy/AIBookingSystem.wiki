@@ -21,3 +21,11 @@ Yesterday: 	Simplified the scope of the project.
 Today:     	Updated the project charter based on the PM guide; read the Scrum Guide and understood more about this; Created user stories and the corresponding criteria.
 
 Blockers:  	-
+
+--- Tuesday 5 June ---
+
+Yesterday:     	Updated the project charter based on the PM guide; read the Scrum Guide and understood more about this; Created user stories and the corresponding criteria.
+
+Today:     	Created System diagram and Data model; Updated Risk register; Created CI workflow in GitHub; Added User stories in issues on GitHub.
+
+Blockers:  	-
