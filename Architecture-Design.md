@@ -1,6 +1,5 @@
 System overview: 
-[draw and describe your system components and how they connect]
-
+[System Diagram](https://www.canva.com/design/DAHLsWT6VEs/TuzSNgoExnWZqntdvaK06g/edit?ui=e30)
 
 Technology stack: [list every technology and why you chose it]
 API design: [list your endpoints — method, URL, purpose, authentication required]
