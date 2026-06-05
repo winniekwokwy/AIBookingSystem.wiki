@@ -28,4 +28,4 @@ Documentation:
 
 Issue: 
 
-The GitHub issue is moved to the Done column in the Projects board.
+* The GitHub issue is moved to the Done column in the Projects board.
