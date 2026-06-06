@@ -9,6 +9,9 @@ Frontend
 Backend
 * .NET
 
+Database
+* PostgreSQL
+
 Version Control/DevOps
 * GitHub
 
