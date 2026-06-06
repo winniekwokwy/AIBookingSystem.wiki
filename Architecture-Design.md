@@ -31,6 +31,6 @@ Data model:
 
 AI integration: [describe how AI features connect to the rest of the system]
 
-Deployment: [README.md](https://github.com/winniekwokwy/AIBookingSystem/blob/main/README.md)
+Deployment: [README](https://github.com/winniekwokwy/AIBookingSystem/blob/main/README.md)
 
 Design decisions: [record key decisions you made and why — valuable for interviews]
