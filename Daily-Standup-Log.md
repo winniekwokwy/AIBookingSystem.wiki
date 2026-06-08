@@ -1,6 +1,6 @@
 --- Monday 8 June ---
 
-Yesterday:     	Added user story - user login in project board; Added stories points to each user story; Updated Data Model to add access log table; Updated iteration name and assigned them to user stories; Removed Requirements from Wiki to avoid duplication; Learned Git commands; Made Acceptance criteria to become tasks.
+Saturday:     	Added user story - user login in project board; Added stories points to each user story; Updated Data Model to add access log table; Updated iteration name and assigned them to user stories; Removed Requirements from Wiki to avoid duplication; Learned Git commands; Made Acceptance criteria to become tasks.
 
 Today:     	Initialized the project; Understanding controller-based WebApi app
 
