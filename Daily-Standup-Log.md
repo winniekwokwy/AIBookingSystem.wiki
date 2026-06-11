@@ -2,7 +2,7 @@
 
 Yesterday:     	Learned EF core framework; Updated Models and the initial setup of the project in Readme
 
-Today:          Reset postgres superuser password
+Today:          Reset postgres superuser password; Created dBContext class; Applied database migrations => database tables are ready
 
 Blockers:  	-
 
