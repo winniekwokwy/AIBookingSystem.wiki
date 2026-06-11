@@ -1,4 +1,5 @@
-### How to reset superuser postgres password (https://sysadminsage.com/how-to-change-postgres-password/)
+### How to reset superuser postgres password 
+(https://sysadminsage.com/how-to-change-postgres-password/)
 1. find where the location of pg_hba.conf 
 
    ps aux | grep postgres
