@@ -1,3 +1,11 @@
+--- Thursday 11 June ---
+
+Yesterday:     	Learned EF core framework; Updated Models and the initial setup of the project in Readme
+
+Today:          Reset postgres superuser password
+
+Blockers:  	-
+
 --- Wednesday 10 June ---
 
 Yesterday:     	Learned "Create a controller-based web API with ASP.NET Core", Dependency Injection (DI), "Routing to controller actions in ASP.NET Core"; Documented the API design; Created Models
