@@ -1,10 +1,10 @@
-### How to reset superuser postgres password 
+### How to reset superuser postgres password on Mac
 (https://sysadminsage.com/how-to-change-postgres-password/)
 1. find where the location of pg_hba.conf 
 
    ps aux | grep postgres
 
-   which shows all the postgres processes running on your machine. From the list you should see one with the format ... -D .... E.G: 
+   which shows all the postgres processes running on your machine. From the list you should see one with the format ... -D ...., e.g 
 
    root            4155   0.0  0.0  2432908     68   ??  S     6May13   0:00.01 sudo su postgres -c /opt/local/lib/postgresql84/bin/postgres -D /opt/local/var/db/postgresql84/defaultdb -p 5432
 
@@ -22,7 +22,7 @@
 
 7. input Server, Database, Port & Username
 
-8. execute psql -U postgres
+8. execute psql -U postgres (it may not be needed)
 
 9. execute ALTER USER postgres WITH PASSWORD ‘your_new_secure_password’
 
