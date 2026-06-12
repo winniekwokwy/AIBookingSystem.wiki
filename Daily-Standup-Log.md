@@ -1,3 +1,11 @@
+--- Friday 12 June ---
+
+Yesterday:      Reset postgres superuser password; Created dBContext class; Applied database migrations => database tables are ready
+
+Today:          Created UserController and UserDTO; Implemented get list of users and get user endpoints.
+
+Blockers:  	-
+
 --- Thursday 11 June ---
 
 Yesterday:     	Learned EF core framework; Updated Models and the initial setup of the project in Readme
