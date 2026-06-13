@@ -1,3 +1,11 @@
+--- Saturday 13 June ---
+
+Yesterday:      Created UserController and UserDTO; Implemented get list of users and get user endpoints.
+
+Today:          Implemented add user function with input validation and change log added.
+
+Blockers:  	-
+
 --- Friday 12 June ---
 
 Yesterday:      Reset postgres superuser password; Created dBContext class; Applied database migrations => database tables are ready
