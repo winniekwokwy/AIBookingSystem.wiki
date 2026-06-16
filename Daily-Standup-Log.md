@@ -1,3 +1,11 @@
+--- Tuesday 16 June ---
+
+Yesterday:         Built DataSeeder, but not tested yet
+
+Today:             Tested DataSeeder; Separating Controller and Service
+
+Blockers:  	   --
+
 --- Monday 15 June ---
 
 Saturday:          Implemented add user function with input validation and change log added.
