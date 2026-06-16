@@ -1,3 +1,11 @@
+--- Monday 15 June ---
+
+Saturday:          Implemented add user function with input validation and change log added.
+
+Today:             Built DataSeeder, but not tested yet
+
+Blockers:  	   pgAdmin doesn't work as expected. Although I'm able to count no. of records in the table, I'm not able to see the content of the tables.
+
 --- Saturday 13 June ---
 
 Yesterday:      Created UserController and UserDTO; Implemented get list of users and get user endpoints.
