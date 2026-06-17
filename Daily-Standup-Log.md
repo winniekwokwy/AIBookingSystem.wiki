@@ -1,3 +1,11 @@
+--- Wednesday 17 June ---
+
+Yesterday:         Tested DataSeeder; Separating Controller and Service
+
+Today:             Revamped the project and split controller into two to separate service.
+
+Blockers:  	   --
+
 --- Tuesday 16 June ---
 
 Yesterday:         Built DataSeeder, but not tested yet
