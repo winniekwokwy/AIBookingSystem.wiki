@@ -1,3 +1,11 @@
+--- Thursday 18 June ---
+
+Yesterday:         Revamped the project and split controller into two to separate service.
+
+Today:             Continued the revamp of the project: from string to enum for role, user status, booking status; removed logs.
+
+Blockers:  	   --
+
 --- Wednesday 17 June ---
 
 Yesterday:         Tested DataSeeder; Separating Controller and Service
