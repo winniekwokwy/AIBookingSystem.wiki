@@ -30,6 +30,7 @@ AI Room Booking System
 - user deactivation
 - privileged users
 - meeting room utilisation report
+- logging
 
 ## 5. Constraints
 - Summer is around the corner that I may be distracted by many things, such as World Cup, Wimbledon tournament or simply a sunny day.
