@@ -1,3 +1,10 @@
+--- Friday 19 June ---
+Yesterday:         Continued the revamp of the project: from string to enum for role, user status, booking status; removed logs.
+
+Today:             Completed unit tests for UserService
+
+Blockers:  	   --
+
 --- Thursday 18 June ---
 
 Yesterday:         Revamped the project and split controller into two to separate service.
