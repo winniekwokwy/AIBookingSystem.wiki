@@ -1,3 +1,11 @@
+--- Saturday 20 June ---
+
+Yesterday:         Completed unit tests for UserService
+
+Today:             Writing unit tests for UserController
+
+Blockers:  	   --
+
 --- Friday 19 June ---
 
 Yesterday:         Continued the revamp of the project: from string to enum for role, user status, booking status; removed logs.
