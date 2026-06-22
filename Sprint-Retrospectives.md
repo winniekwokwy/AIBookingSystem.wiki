@@ -1,3 +1,19 @@
+--- Sprint 2 ---
+
+Dates: 22th June 2026 to 11th July 2026
+
+Sprint Goal:
+
+By Saturday 11th Jul, I have a working API with the tested user and room management that I can demo in Postman.
+
+--- Retrospective ---
+
+What went well: 
+
+What did not go well: 
+
+What I will change:
+
 --- Sprint 1 ---
 
 Dates: 8th June 2026 to 20th June 2026
@@ -21,19 +37,3 @@ What I will change:
 1. Stick with the original plan, not to add new things unless it's necessary
 2. Buffer more time for programming
 3. Allocate time for writing unit tests
-
---- Sprint 2 ---
-
-Dates: 22th June 2026 to 11th July 2026
-
-Sprint Goal:
-
-By Saturday 11th Jul, I have a working API with the tested user and room management that I can demo in Postman.
-
---- Retrospective ---
-
-What went well: 
-
-What did not go well: 
-
-What I will change:
