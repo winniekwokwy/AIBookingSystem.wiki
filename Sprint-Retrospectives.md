@@ -4,12 +4,36 @@ Dates: 8th June 2026 to 20th June 2026
 
 Sprint Goal:
 
-By Saturday 20th Jun, I have a working API with user and room management and room booking that I can demo in Postman.
+By Saturday 20th Jun, I have a working API with user and room creation and room booking that I can demo in Postman.
 
 --- Retrospective ---
 
-What went well:
+What went well: I cleared certain concepts, like the standard architecture of web api, how to write unit tests, dependency injection, etc...
 
-What did not go well:
+What did not go well: 
+
+1. I didn't stick with the original plan to add logs, but then i realised that i have to handle more problems. That made me wasted time on these.
+2. Due to lack of experiences, I wasn't sure what was the best for programming the system, e.g. using enum or not. That made me changes the program back and forth; and thus, spent more time.
+3. I didn't plan the time for learning and writing unit tests
+
+What I will change:
+
+1. Stick with the original plan, not to add new things unless it's necessary
+2. Buffer more time for programming
+3. Allocate time for writing unit tests
+
+--- Sprint 2 ---
+
+Dates: 22th June 2026 to 11th July 2026
+
+Sprint Goal:
+
+By Saturday 11th Jul, I have a working API with the tested user and room management that I can demo in Postman.
+
+--- Retrospective ---
+
+What went well: 
+
+What did not go well: 
 
 What I will change:
