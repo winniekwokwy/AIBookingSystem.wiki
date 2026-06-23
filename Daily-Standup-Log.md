@@ -1,3 +1,14 @@
+--- Tuesday 23 June ---
+
+Yesterday:         Completed unit tests for UserController and UserRespository.
+
+Today:             Created RoomRepository, RoomService and RoomController; Fixed Build issue,
+                   /usr/share/dotnet/sdk/10.0.301/NuGet.targets(521,5): error MSB3202: The project file
+                   "/home/runner/work/AIBookingSystem/AIBookingSystem/WebAPI.Tests/WebAPI.Tests.csproj" was not found. 
+                   [/home/runner/work/AIBookingSystem/AIBookingSystem/AIBookingSystem.slnx]
+
+Blockers:  	   --
+
 --- Monday 22 June ---
 
 Saturday:          Writing unit tests for UserController
