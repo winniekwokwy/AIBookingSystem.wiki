@@ -1,3 +1,11 @@
+--- Monday 22 June ---
+
+Saturday:          Writing unit tests for UserController
+
+Today:             Completed unit tests for UserController and UserRespository.
+
+Blockers:  	   --
+
 --- Saturday 20 June ---
 
 Yesterday:         Completed unit tests for UserService
