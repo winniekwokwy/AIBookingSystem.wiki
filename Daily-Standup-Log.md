@@ -1,4 +1,12 @@
---- Wednesday 24 June ---
+--- Friday 26 June ---
+
+Yesterday:         Completed unit tests for RoomService and RoomRepository.
+
+Today:             Added List rooms function and related unit tests; Resolved all warnings
+
+Blockers:  	   --
+
+--- Thursday 25 June ---
 
 Yesterday:         Completed unit tests for RoomController; building unit tests for RoomService.
 
