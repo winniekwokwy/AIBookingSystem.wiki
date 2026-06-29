@@ -1,3 +1,11 @@
+--- Monday 29 June ---
+
+Friday:            Added List rooms function and related unit tests; Resolved all warnings
+
+Today:             Seeded Bookings; Added FinaAvailableRooms method.
+
+Blockers:  	   --
+
 --- Friday 26 June ---
 
 Yesterday:         Completed unit tests for RoomService and RoomRepository.
