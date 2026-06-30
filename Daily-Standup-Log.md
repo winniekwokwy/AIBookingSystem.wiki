@@ -1,8 +1,16 @@
+--- Tuesday 30 June ---
+
+Yesterday:         Seeded Bookings; Added FindAvailableRooms method.
+
+Today:             Tested FindAvailableRooms method; Completed FindAvailableRooms unit tests for RoomController; Wrtiing FindAvailableRooms unit tests for RoomService
+
+Blockers:  	   --
+
 --- Monday 29 June ---
 
 Friday:            Added List rooms function and related unit tests; Resolved all warnings
 
-Today:             Seeded Bookings; Added FinaAvailableRooms method.
+Today:             Seeded Bookings; Added FindAvailableRooms method.
 
 Blockers:  	   --
 
