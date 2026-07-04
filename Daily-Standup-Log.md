@@ -1,3 +1,27 @@
+--- Friday 3 July ---
+
+Yesterday:         Completed FindAvailableRooms unit tests; Completed BookRoom, IsRoomAvailable and ListBookings methods.
+
+Today:             Completed ListBookings unit tests for BookingController; Writing BookRoom unit tests for BookingController.
+
+Blockers:  	   --
+
+--- Thursday 2 July ---
+
+Yesterday:         Tested FindAvailableRooms method; Completed FindAvailableRooms unit tests for RoomController; Wrtiing FindAvailableRooms unit tests for RoomService
+
+Today:             Completed FindAvailableRooms unit tests; Completed BookRoom, IsRoomAvailable and ListBookings methods.
+
+Blockers:  	   --
+
+--- Wednesday 1 July ---
+
+Yesterday:         Tested FindAvailableRooms method; Completed FindAvailableRooms unit tests for RoomController; Wrtiing FindAvailableRooms unit tests for RoomService
+
+Today:             Completed FindAvailableRooms unit tests.
+
+Blockers:  	   --
+
 --- Tuesday 30 June ---
 
 Yesterday:         Seeded Bookings; Added FindAvailableRooms method.
