@@ -18,7 +18,7 @@ Blockers:  	   --
 
 Yesterday:         Tested FindAvailableRooms method; Completed FindAvailableRooms unit tests for RoomController; Wrtiing FindAvailableRooms unit tests for RoomService
 
-Today:             Completed FindAvailableRooms unit tests.
+Today:             Completed FindAvailableRooms unit tests and TimeServices class.
 
 Blockers:  	   --
 
