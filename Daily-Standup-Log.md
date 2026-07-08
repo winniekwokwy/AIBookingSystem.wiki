@@ -2,7 +2,7 @@
 
 Yesterday:         Completed ListBookings unit tests for BookingService; Writing BookRoom unit tests for BookingService
 
-Today:             Completed all unit tests for BookingService and ListBookings unit tests for BookingRepo; Writing BookRoom unit tests for BookingRepo
+Today:             Completed all unit tests for BookingService and BookingRepo
 
 Blockers:  	   --
 
