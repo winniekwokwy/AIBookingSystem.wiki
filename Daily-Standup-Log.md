@@ -1,3 +1,27 @@
+--- Wednesday 8 July ---
+
+Yesterday:         Completed ListBookings unit tests for BookingService; Writing BookRoom unit tests for BookingService
+
+Today:             Completed all unit tests for BookingService and ListBookings unit tests for BookingRepo; Writing BookRoom unit tests for BookingRepo
+
+Blockers:  	   --
+
+--- Tuesday 7 July ---
+
+Yesterday:        Completed unit tests for BookingController and MapBooking2DTO, IsStatusValid, StatusMappingEnum2String, StatusMappingString2Enum unit tests for BookingService.
+
+Today:            Completed ListBookings unit tests for BookingService; Writing BookRoom unit tests for BookingService
+ 
+Blockers:  	   --
+
+--- Monday 6 July ---
+
+Last Friday:       Completed ListBookings unit tests for BookingController; Writing BookRoom unit tests for BookingController.
+
+Today:             Completed unit tests for BookingController and MapBooking2DTO, IsStatusValid, StatusMappingEnum2String, StatusMappingString2Enum unit tests for BookingService.
+
+Blockers:  	   --
+
 --- Friday 3 July ---
 
 Yesterday:         Completed FindAvailableRooms unit tests; Completed BookRoom, IsRoomAvailable and ListBookings methods.
