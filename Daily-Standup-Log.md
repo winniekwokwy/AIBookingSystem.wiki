@@ -1,3 +1,11 @@
+--- Thursday 9 July ---
+
+Yesterday:         Completed all unit tests for BookingService and BookingRepo
+
+Today:             Completed cancel booking feature and unit tests.
+
+Blockers:  	   --
+
 --- Wednesday 8 July ---
 
 Yesterday:         Completed ListBookings unit tests for BookingService; Writing BookRoom unit tests for BookingService
