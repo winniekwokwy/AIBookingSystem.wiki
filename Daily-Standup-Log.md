@@ -1,3 +1,11 @@
+--- Friday 10 July ---
+
+Yesterday:         Completed cancel booking feature and unit tests.
+
+Today:             Completed storing password securely, list of booking by username and the related unit tests.
+
+Blockers:  	   --
+
 --- Thursday 9 July ---
 
 Yesterday:         Completed all unit tests for BookingService and BookingRepo
