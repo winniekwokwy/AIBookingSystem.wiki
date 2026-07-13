@@ -1,3 +1,19 @@
+--- Sprint 3 ---
+
+Dates: 13th July 2026 to 1st August 2026
+
+Sprint Goal:
+
+By Saturday 1st August 2026, I have a working API with the tested user and room management that I can demo in Postman.
+
+--- Retrospective ---
+
+What went well: 
+
+What did not go well: 
+
+What I will change:
+
 --- Sprint 2 ---
 
 Dates: 22th June 2026 to 11th July 2026
