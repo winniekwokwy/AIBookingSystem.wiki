@@ -1,3 +1,11 @@
+--- Monday 13 July ---
+
+Friday:            Completed storing password securely, list of booking by username and the related unit tests.
+
+Today:             Studied how to secure web api, e.g. HMAC authentication, basic authentication, role-based basic authentication, JWT authentication, etc... Implementing authentication and authorization by referencing example in Dotnettutorials.com.
+
+Blockers:  	   --
+
 --- Friday 10 July ---
 
 Yesterday:         Completed cancel booking feature and unit tests.
