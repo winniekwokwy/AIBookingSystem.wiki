@@ -1,10 +1,10 @@
 --- Sprint 3 ---
 
-Dates: 13th July 2026 to 1st August 2026
+Dates: 6th July 2026 to 24th July 2026
 
 Sprint Goal:
 
-By Saturday 1st August 2026, I have a working API with the tested user and room management that I can demo in Postman.
+By Saturday 1st August 2026, I have a working API with the tested room management that I can demo in Postman. and I have studied and basic idea on how to implement 
 
 --- Retrospective ---
 
@@ -16,7 +16,7 @@ What I will change:
 
 --- Sprint 2 ---
 
-Dates: 22th June 2026 to 11th July 2026
+Dates: 22th June 2026 to 4th July 2026
 
 Sprint Goal:
 
@@ -24,11 +24,11 @@ By Saturday 11th Jul, I have a working API with the tested user and room managem
 
 --- Retrospective ---
 
-What went well: 
+What went well: I learned how to test controller, service and repository. I started to know how to debug unit tests.
 
-What did not go well: 
+What did not go well: As I didn't schedule time for writing unit tests, I wasn't able to complete the room management features. Besides, the original plan was a bit aggressive that I don't have buffer when there are something coming up.
 
-What I will change:
+What I will change: I'll update the schedule for writing and debugging unit tests and for special situations.
 
 --- Sprint 1 ---
 
