@@ -1,3 +1,11 @@
+--- Tuesday 14 July ---
+
+Yesterday:         Studied how to secure web api, e.g. HMAC authentication, basic authentication, role-based basic authentication, JWT authentication, etc... Implementing authentication and authorization by referencing example in Dotnettutorials.com.
+
+Today:             Developed authorization and authentication.
+
+Blockers:  	   --
+
 --- Monday 13 July ---
 
 Friday:            Completed storing password securely, list of booking by username and the related unit tests.
