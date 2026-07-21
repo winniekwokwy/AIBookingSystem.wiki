@@ -1,3 +1,11 @@
+--- Tuesday 21 July ---
+
+Last Tuesday:      Developed authorization and authentication.
+
+Today:             Implemented unit tests for the authentication parts of UserService.
+ 
+Blockers:  	   --
+
 --- Tuesday 14 July ---
 
 Yesterday:         Studied how to secure web api, e.g. HMAC authentication, basic authentication, role-based basic authentication, JWT authentication, etc... Implementing authentication and authorization by referencing example in Dotnettutorials.com.
