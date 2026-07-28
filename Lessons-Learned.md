@@ -1,20 +1,22 @@
-### How to solve Microsoft.EntityFrameworkCore.Database.Connection[20004] An error occurred using the connection to database 'RoomBooking' on server 'tcp://localhost:5432'.
+### How to solve 
 
-> 1. Check if database is listening on port 5432
-> 
-> sudo lsof -nP -iTCP:5432 -sTCP:LISTEN | grep -i postgres
-> 
-> 2. Find out which postgres process is running and where postgresql.conf is stored
-> 
-> ps aux | grep -E "postgres|postmaster" | grep -v grep
-> 
-> 3. Check which port the database is listening on
-> 
-> grep -n "^[# ]*port[ ]*=" [/path/to/data/]postgresql.conf (replace [/path/to/data/] with the actual path)
-> 
-> 4. Change the port to 5432
-> 
-> vi [/path/to/data/]postgresql.conf (replace [/path/to/data/] with the actual path)
+Microsoft.EntityFrameworkCore.Database.Connection[20004] An error occurred using the connection to database 'RoomBooking' on server 'tcp://localhost:5432'.
+
+1. Check if database is listening on port 5432
+
+sudo lsof -nP -iTCP:5432 -sTCP:LISTEN | grep -i postgres
+ 
+2. Find out which postgres process is running and where postgresql.conf is stored
+ 
+ps aux | grep -E "postgres|postmaster" | grep -v grep
+ 
+3. Check which port the database is listening on
+ 
+grep -n "^[# ]*port[ ]*=" [/path/to/data/]postgresql.conf (replace [/path/to/data/] with the actual path)
+ 
+4. Change the port to 5432
+ 
+vi [/path/to/data/]postgresql.conf (replace [/path/to/data/] with the actual path)
 
 ### How to reset superuser postgres password on Mac
 (https://sysadminsage.com/how-to-change-postgres-password/)
