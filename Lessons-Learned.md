@@ -1,7 +1,4 @@
-### Troubleshooting
-1. When starting the application, the following error is showed.
-
-Microsoft.EntityFrameworkCore.Database.Connection[20004]
+### How to solve Microsoft.EntityFrameworkCore.Database.Connection[20004]
       An error occurred using the connection to database 'RoomBooking' on server 'tcp://localhost:5432'.
 
 > * Check if database is listening on port 5432
