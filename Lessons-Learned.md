@@ -1,19 +1,18 @@
-### How to solve Microsoft.EntityFrameworkCore.Database.Connection[20004]
-      An error occurred using the connection to database 'RoomBooking' on server 'tcp://localhost:5432'.
+### How to solve Microsoft.EntityFrameworkCore.Database.Connection[20004] An error occurred using the connection to database 'RoomBooking' on server 'tcp://localhost:5432'.
 
-> * Check if database is listening on port 5432
+> 1. Check if database is listening on port 5432
 > 
 > sudo lsof -nP -iTCP:5432 -sTCP:LISTEN | grep -i postgres
 > 
-> * Find out which postgres process is running and where postgresql.conf is stored
+> 2. Find out which postgres process is running and where postgresql.conf is stored
 > 
 > ps aux | grep -E "postgres|postmaster" | grep -v grep
 > 
-> * Check which port the database is listening on
+> 3. Check which port the database is listening on
 > 
 > grep -n "^[# ]*port[ ]*=" [/path/to/data/]postgresql.conf (replace [/path/to/data/] with the actual path)
 > 
-> * Change the port to 5432
+> 4. Change the port to 5432
 > 
 > vi [/path/to/data/]postgresql.conf (replace [/path/to/data/] with the actual path)
 
