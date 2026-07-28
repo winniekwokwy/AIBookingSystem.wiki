@@ -1,3 +1,11 @@
+--- Tuesday 28 July ---
+
+Yesterday:         Modified controllers to check the input parameter by checking if ModelState is valid; Corrected the mistakes on logic when I split service into service and repository; Corrected the mistakes on initializing ClientCacheRepository
+
+Today:             Solved the database connection issue.
+
+Blockers:  	   -
+
 --- Monday 27 July ---
 
 Last Tuesday:      Implemented unit tests for the authentication parts of UserService.
