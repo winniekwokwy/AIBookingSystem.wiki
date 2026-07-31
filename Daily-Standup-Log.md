@@ -1,3 +1,19 @@
+--- Friday 31 July ---
+
+Yesterday:         Building integration test.
+
+Today:             Tested login flow.
+
+Blockers:  	   -
+
+--- Thursday 30 July ---
+
+Yesterday:         Completed the unit tests of Authentication and Authorization.
+
+Today:             Building integration test.
+
+Blockers:  	   -
+
 --- Wednesday 29 July ---
 
 Yesterday:         Solved the database connection issue.
