@@ -1,3 +1,19 @@
+--- Tuesday 4 August ---
+
+Yesterday:         Built integration test for testing refresh token flow
+
+Today:             Tested refresh token flow and building integration tests for testing create user flow
+
+Blockers:  	   -
+
+--- Monday 3 August ---
+
+Last Friday:       Tested login flow.
+
+Today:             Built integration test for testing refresh token flow
+
+Blockers:  	   -
+
 --- Friday 31 July ---
 
 Yesterday:         Building integration test.
