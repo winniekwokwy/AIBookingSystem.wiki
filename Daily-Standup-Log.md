@@ -1,3 +1,19 @@
+--- Thursday 6 August ---
+
+Yesterday:         Completed integration test of all endpoints of AuthController
+
+Today:             Completed integration test of all endpoints of UserController
+
+Blockers:  	   -
+
+--- Wednesday 5 August ---
+
+Yesterday:         Tested refresh token flow and building integration tests for testing create user flow
+
+Today:             Completed integration test of all endpoints of AuthController
+
+Blockers:  	   -
+
 --- Tuesday 4 August ---
 
 Yesterday:         Built integration test for testing refresh token flow
