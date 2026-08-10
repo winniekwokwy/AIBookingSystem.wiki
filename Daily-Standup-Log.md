@@ -1,8 +1,16 @@
+--- Friday 7 August ---
+
+Last Friday:       Completed integration tests for all endpoints of UserController
+
+Today:             Building integration tests for endpoints of RoomController.
+
+Blockers:  	   -
+
 --- Thursday 6 August ---
 
-Yesterday:         Completed integration test of all endpoints of AuthController
+Yesterday:         Completed integration tests for all endpoints of AuthController
 
-Today:             Completed integration test of all endpoints of UserController
+Today:             Completed integration tests for all endpoints of UserController
 
 Blockers:  	   -
 
