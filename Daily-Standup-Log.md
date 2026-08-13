@@ -1,4 +1,20 @@
---- Friday 10 August ---
+--- Thursday 13 August ---
+
+Tuesday:           Building integration tests for endpoints of BookingController.
+
+Today:             Changed how bookings are accessed, created and cancelled from providing userid to getting userid from httpcontext; Updated unit tests accordingly; Continue building integration tests for endpoints of BookingController.
+
+Blockers:  
+
+--- Tuesday 11 August ---
+
+Yesterday:         Completed integration tests for all endpoints of RoomController.
+
+Today:             Building integration tests for endpoints of BookingController; changed the way to generate sample data from generate once for the whole test class to reset database each test (to avoid results of one test affecting other tests); changed how to create bookingcontroller in BookingControllerUnitTests from Dependency injection in constructor to create the controller in each test to mimic getting user id and username from httpcontext. 
+
+Blockers:  
+
+--- Monday 10 August ---
 
 Last Friday:       Building integration tests for endpoints of RoomController.
 
