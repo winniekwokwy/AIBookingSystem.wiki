@@ -1,3 +1,11 @@
+--- Monday 7 September ---
+
+13 Aug:             Changed how bookings are accessed, created and cancelled from providing userid to getting userid from httpcontext; Changed only admin can access to user; Updated integration tests and/or unit tests accordingly; Continue building integration tests for endpoints of BookingController.
+
+Today:             Migrate to MTP.
+
+Blockers:  
+
 --- Thursday 13 August ---
 
 Tuesday:           Building integration tests for endpoints of BookingController.
